@@ -1,6 +1,5 @@
 # UNObot Wiki
 * [Main Page][main]
----
 * [User Commands][userhome]
   * [UNObot][unobot]
   * [UNObot-Core][core]
@@ -20,15 +19,15 @@
 
 <!--- User Commands -->
 
-[userhome]: https://github.com/DoggySazHi/UNObot/wiki/User/Home
-[unobot]: https://github.com/DoggySazHi/UNObot/wiki/User/UNObot
-[core]: https://github.com/DoggySazHi/UNObot/wiki/User/UNObot.Core
-[google]: https://github.com/DoggySazHi/UNObot/wiki/User/UNObot.Google.md
-[misc]: https://github.com/DoggySazHi/UNObot/wiki/User/UNObot.Misc
-[musicbot]: https://github.com/DoggySazHi/UNObot/wiki/User/UNObot.MusicBot
-[serverquery]: https://github.com/DoggySazHi/UNObot/wiki/User/UNObot.ServerQuery
-[connectbot]: https://github.com/DoggySazHi/UNObot/wiki/User/ConnectBot
-[duplicatedetector]: https://github.com/DoggySazHi/UNObot/wiki/User/DuplicateDetector
+[userhome]: https://github.com/DoggySazHi/UNObot/wiki/Home
+[unobot]: https://github.com/DoggySazHi/UNObot/wiki/UNObot
+[core]: https://github.com/DoggySazHi/UNObot/wiki/UNObot.Core
+[google]: https://github.com/DoggySazHi/UNObot/wiki/UNObot.Google.md
+[misc]: https://github.com/DoggySazHi/UNObot/wiki/UNObot.Misc
+[musicbot]: https://github.com/DoggySazHi/UNObot/wiki/UNObot.MusicBot
+[serverquery]: https://github.com/DoggySazHi/UNObot/wiki/UNObot.ServerQuery
+[connectbot]: https://github.com/DoggySazHi/UNObot/wiki/ConnectBot
+[duplicatedetector]: https://github.com/DoggySazHi/UNObot/wiki/DuplicateDetector
 
 <!--- Dev Info -->
 
