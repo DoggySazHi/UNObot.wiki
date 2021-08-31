@@ -19,7 +19,7 @@
 
 <!--- User Commands -->
 
-[userhome]: https://github.com/DoggySazHi/UNObot/wiki/Home
+[userhome]: https://github.com/DoggySazHi/UNObot/wiki/UserHome
 [unobot]: https://github.com/DoggySazHi/UNObot/wiki/UNObot
 [core]: https://github.com/DoggySazHi/UNObot/wiki/UNObot.Core
 [google]: https://github.com/DoggySazHi/UNObot/wiki/UNObot.Google.md
@@ -31,8 +31,8 @@
 
 <!--- Dev Info -->
 
-[devhome]: https://github.com/DoggySazHi/UNObot/wiki/Dev/Home
-[slashcommands]: https://github.com/DoggySazHi/UNObot/wiki/Dev/Slash-Commands
-[config]: https://github.com/DoggySazHi/UNObot/wiki/Dev/Configuration
-[botplugins]: https://github.com/DoggySazHi/UNObot/wiki/Dev/UNObot.Plugins
-[plugins]: https://github.com/DoggySazHi/UNObot/wiki/Dev/Plugins
+[devhome]: https://github.com/DoggySazHi/UNObot/wiki/DevHome
+[slashcommands]: https://github.com/DoggySazHi/UNObot/wiki/Slash-Commands
+[config]: https://github.com/DoggySazHi/UNObot/wiki/Configuration
+[botplugins]: https://github.com/DoggySazHi/UNObot/wiki/UNObot.Plugins
+[plugins]: https://github.com/DoggySazHi/UNObot/wiki/Plugins
