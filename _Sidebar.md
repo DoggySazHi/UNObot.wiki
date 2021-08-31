@@ -15,7 +15,7 @@
   * [UNObot-Plugins][botplugins]
   * [Slash Commands][slashcommands]
 
-[main]: https://github.com/DoggySazHi/UNObot/wiki/Main-Page
+[main]: https://github.com/DoggySazHi/UNObot/wiki/Home
 
 <!--- User Commands -->
 
